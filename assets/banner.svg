@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="MindSparQ Education and Technology banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070E1A"/>
+      <stop offset="0.55" stop-color="#0D1F3A"/>
+      <stop offset="1" stop-color="#070E1A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#E6F1FF"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="fadeGrid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="white" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.05"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="320" fill="url(#fadeGrid)"/>
+    </mask>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
+  <circle cx="960" cy="70" r="240" fill="url(#cyanGlow)"/>
+  <circle cx="180" cy="310" r="210" fill="url(#violetGlow)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+  <g fill="none" stroke="#22D3EE" stroke-width="1.5" opacity="0.32">
+    <path d="M880 268H974V222H1064"/>
+    <path d="M900 292H1000V246H1090"/>
+    <path d="M1136 232V186H1180"/>
+  </g>
+  <g fill="#22D3EE" opacity="0.7">
+    <circle cx="974" cy="222" r="4"/>
+    <circle cx="1000" cy="246" r="4"/>
+    <circle cx="1064" cy="222" r="4"/>
+    <circle cx="1090" cy="246" r="4"/>
+  </g>
+
+  <g transform="translate(72 0)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <text x="0" y="118" font-size="68" font-weight="800" letter-spacing="-1.5" fill="url(#textGrad)">MindSparQ</text>
+    <text x="4" y="156" font-size="19" font-weight="600" letter-spacing="7" fill="#8FA6C4">EDUCATION &amp; TECHNOLOGY</text>
+    <text x="2" y="210" font-size="24" font-weight="500" fill="#E6F1FF">Empowering Minds. Engineering the Future.</text>
+    <text x="2" y="248" font-size="15" font-weight="500" fill="#7FA3C8">Abacus &#183; Vedic Math &#183; AI Coding &#183; Robotics &#160;|&#160; Butwal, Nepal</text>
+  </g>
+
+  <g transform="translate(1030 160)">
+    <circle r="92" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.8"/>
+    <circle r="70" fill="none" stroke="#8B5CF6" stroke-width="1.5" opacity="0.55"/>
+    <circle r="48" fill="#0E2140" stroke="#22D3EE" stroke-width="1.5"/>
+    <path d="M0 -34 L10 -10 L34 0 L10 10 L0 34 L-10 10 L-34 0 L-10 -10 Z" fill="url(#accent)"/>
+    <circle cx="0" cy="-92" r="5" fill="#22D3EE"/>
+    <circle cx="92" cy="0" r="5" fill="#A78BFA"/>
+    <circle cx="0" cy="92" r="5" fill="#22D3EE"/>
+    <circle cx="-92" cy="0" r="5" fill="#A78BFA"/>
+  </g>
+
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accent)" opacity="0.6"/>
+</svg>
